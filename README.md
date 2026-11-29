@@ -6,12 +6,6 @@ ReTech Connect is a front-end WhatsApp Web-inspired messaging demo built with HT
 
 Open `index.html` directly in a browser, or serve the folder with a local static server:
 
-```powershell
-cd "ReTech-WhatsApp"
-python -m http.server 5500
-```
-
-Then visit `http://localhost:5500`.
 
 ## Features
 
